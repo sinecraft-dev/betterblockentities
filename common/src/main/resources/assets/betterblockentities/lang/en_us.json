@@ -84,5 +84,7 @@
   "bbe.config.storage.main.misc.shademode.type.vanilla" : "Vanilla",
 
   "bbe.config.storage.main.misc.banner_pose" : "Banner Pose",
-  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Rotates the banner canvas/flag to a preset position"
+  "bbe.config.storage.main.misc.banner_pose.tooltip" : "Rotates the banner canvas/flag to a preset position",
+  "bbe.config.storage.main.misc.sign_text_distance.value" : "%s blocks",
+  "bbe.config.storage.main.misc.banner_pose.value" : "%s deg"
 }
