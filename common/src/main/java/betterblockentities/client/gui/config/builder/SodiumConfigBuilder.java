@@ -124,7 +124,7 @@ public class SodiumConfigBuilder implements ConfigEntryPoint {
                                         () -> (int) GlobalScope.CONFIG.MAIN.getOption("misc.sign_text_distance").getValue()
                                 )
                                 .setRange(new Range(1, 64, 1))
-                                .setValueFormatter(value -> Component.literal(value + " blocks"))
+                                .setValueFormatter(value -> Component.translatable("bbe.config.storage.main.misc.sign_text_distance.value", value))
                                 .setEnabledProvider(c -> c.readBooleanOption(MASTER) && c.readBooleanOption(sign)
                                         && c.readBooleanOption(signText), MASTER, sign, signText)
                                 .setFlags(OptionFlag.REQUIRES_ASSET_RELOAD)
@@ -224,7 +224,7 @@ public class SodiumConfigBuilder implements ConfigEntryPoint {
                                 .setRange(new Range(1, 9, 1))
                                 .setValueFormatter(value -> {
                                     float degrees = Math.clamp(-0.45f * value, -4.05f, -0.45f);
-                                    return Component.literal(String.format(java.util.Locale.ROOT, "%.2f deg", Math.abs(degrees)));
+                                    return Component.translatable("bbe.config.storage.main.misc.banner_pose.value", String.format(java.util.Locale.ROOT, "%.2f", Math.abs(degrees)));
                                 })
                                 .setEnabledProvider(c -> c.readBooleanOption(MASTER) && c.readBooleanOption(banner), MASTER, banner)
                                 .setFlags(OptionFlag.REQUIRES_ASSET_RELOAD)
